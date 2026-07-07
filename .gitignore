@@ -1,0 +1,12 @@
+# Build artifacts
+_template.html
+
+# OpenCode session metadata
+.omo/
+
+# Playwright test artifacts
+.playwright-mcp/
+
+# OS
+.DS_Store
+Thumbs.db
