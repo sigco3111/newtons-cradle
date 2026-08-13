@@ -8,11 +8,11 @@
 
 ## 🎬 Live Demo
 
-> **👉 [https://newtons-cradle-virid.vercel.app/](https://newtons-cradle-virid.vercel.app/)** — Runs directly in browser
+> **👉 [https://sigco3111.github.io/newtons-cradle/](https://sigco3111.github.io/newtons-cradle/)** — Runs directly in browser
 
 | | |
 |---|---|
-| ![Demo](https://img.shields.io/badge/Live-Demo-7C3AED?style=for-the-badge&logo=vercel&logoColor=white) | [![Repo](https://img.shields.io/badge/GitHub-sigco3111%2Fnewtons--cradle-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sigco3111/newtons-cradle) |
+| ![Demo](https://img.shields.io/badge/Live-Demo-222222?style=for-the-badge&logo=githubpages&logoColor=white) | [![Repo](https://img.shields.io/badge/GitHub-sigco3111%2Fnewtons--cradle-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sigco3111/newtons-cradle) |
 | ![Status](https://img.shields.io/badge/Status-Live-22C55E?style=flat-square) | ![Stack](https://img.shields.io/badge/Stack-Three.js%20%2B%20Cannon.js-000000?style=flat-square&logo=three.js&logoColor=white) |
 | ![License](https://img.shields.io/badge/License-MIT-F1C40F?style=flat-square) | ![Deps](https://img.shields.io/badge/Dependencies-0-9CA3AF?style=flat-square) |
 
@@ -79,8 +79,8 @@ python3 -m http.server 8000
 # → http://localhost:8000
 ```
 
-### Option 3: Live demo (Vercel)
-[https://newtons-cradle-virid.vercel.app/](https://newtons-cradle-virid.vercel.app/) — No install required.
+### Option 3: Live demo (GitHub Pages)
+[https://sigco3111.github.io/newtons-cradle/](https://sigco3111.github.io/newtons-cradle/) — No install required.
 
 ---
 
@@ -124,7 +124,7 @@ newtons-cradle/
 ├── README.md               # Korean (default)
 ├── README.en.md            # English (this file)
 ├── LICENSE                 # MIT
-├── .gitignore              # Excludes Vercel + OS artifacts
+├── .gitignore              # Excludes GitHub Pages hosting + OS artifacts
 └── cradle-*.png            # 6 screenshots (README visuals)
 ```
 
@@ -165,7 +165,7 @@ Setting `COLLISION_DAMPING` closer to 1.0 makes a "perpetual motion" cradle; 0.9
 - [x] Cannon.js momentum-conserving collisions
 - [x] Web Audio collision sound (pitch/volume mapping)
 - [x] Mouse drag interaction (pull ball)
-- [x] Live demo deployed to Vercel
+- [x] Live demo deployed to GitHub Pages
 - [ ] Mobile touch interaction (currently mouse only)
 - [ ] Ball count slider (3~7 balls)
 - [ ] Multi-camera presets (front / side / top)

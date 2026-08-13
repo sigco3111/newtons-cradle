@@ -8,11 +8,11 @@
 
 ## 🎬 라이브 데모
 
-> **👉 [https://newtons-cradle-virid.vercel.app/](https://newtons-cradle-virid.vercel.app/)** — 브라우저에서 바로 실행
+> **👉 [https://sigco3111.github.io/newtons-cradle/](https://sigco3111.github.io/newtons-cradle/)** — 브라우저에서 바로 실행
 
 | | |
 |---|---|
-| ![Demo](https://img.shields.io/badge/Live-Demo-7C3AED?style=for-the-badge&logo=vercel&logoColor=white) | [![Repo](https://img.shields.io/badge/GitHub-sigco3111%2Fnewtons--cradle-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sigco3111/newtons-cradle) |
+| ![Demo](https://img.shields.io/badge/Live-Demo-222222?style=for-the-badge&logo=githubpages&logoColor=white) | [![Repo](https://img.shields.io/badge/GitHub-sigco3111%2Fnewtons--cradle-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sigco3111/newtons-cradle) |
 | ![Status](https://img.shields.io/badge/Status-Live-22C55E?style=flat-square) | ![Stack](https://img.shields.io/badge/Stack-Three.js%20%2B%20Cannon.js-000000?style=flat-square&logo=three.js&logoColor=white) |
 | ![License](https://img.shields.io/badge/License-MIT-F1C40F?style=flat-square) | ![Deps](https://img.shields.io/badge/Dependencies-0-9CA3AF?style=flat-square) |
 
@@ -79,8 +79,8 @@ python3 -m http.server 8000
 # → http://localhost:8000
 ```
 
-### 방법 3: 라이브 데모 (Vercel)
-[https://newtons-cradle-virid.vercel.app/](https://newtons-cradle-virid.vercel.app/) — 별도 설치 없이 바로 확인 가능합니다.
+### 방법 3: 라이브 데모 (GitHub Pages)
+[https://sigco3111.github.io/newtons-cradle/](https://sigco3111.github.io/newtons-cradle/) — 별도 설치 없이 바로 확인 가능합니다.
 
 ---
 
@@ -124,7 +124,7 @@ newtons-cradle/
 ├── README.md               # 한국어 (기본)
 ├── README.en.md            # English (옵션)
 ├── LICENSE                 # MIT
-├── .gitignore              # Vercel + OS 부산물 제외
+├── .gitignore              # GitHub Pages 호스팅 + OS 부산물 제외
 └── cradle-*.png            # 스크린샷 6종 (README 시각 자료)
 ```
 
@@ -165,7 +165,7 @@ const COLLISION_DAMPING   = 0.999;  // 공 사이 충돌 감쇠 (1.0 = 무손실
 - [x] Cannon.js 운동량 보존 충돌
 - [x] Web Audio 충돌음 (피치/볼륨 매핑)
 - [x] 마우스 드래그 인터랙션 (공 당기기)
-- [x] 라이브 데모 Vercel 배포
+- [x] 라이브 데모 GitHub Pages 배포
 - [ ] 모바일 터치 인터랙션 (현재 마우스만)
 - [ ] 공 갯수 조절 슬라이더 (3~7구)
 - [ ] 다중 카메라 프리셋 (정면 / 측면 / 위)
